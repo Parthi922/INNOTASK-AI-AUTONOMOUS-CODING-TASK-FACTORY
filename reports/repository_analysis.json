@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-01T08:56:55.928Z",
+  "analyses": [
+    {
+      "id": 3,
+      "repo_key": "jsoncpp",
+      "commit_sha": "89e2973c754a9c02a49974d839779b151e95afd6",
+      "language": "C++",
+      "total_files": 252,
+      "module_count": 13,
+      "public_api_count": 32,
+      "test_file_count": 3,
+      "total_test_cases": 0,
+      "created_at": "2026-12-01 08:56:55"
+    },
+    {
+      "id": 2,
+      "repo_key": "zod",
+      "commit_sha": "e30870369d5b8f31ff4d0130d4439fd997deb523",
+      "language": "TypeScript",
+      "total_files": 236,
+      "module_count": 22,
+      "public_api_count": 173,
+      "test_file_count": 59,
+      "total_test_cases": 550,
+      "created_at": "2026-12-01 08:56:28"
+    },
+    {
+      "id": 1,
+      "repo_key": "click",
+      "commit_sha": "934813e4d421071a1b3db3973c02fe2721359a6e",
+      "language": "Python",
+      "total_files": 165,
+      "module_count": 16,
+      "public_api_count": 136,
+      "test_file_count": 20,
+      "total_test_cases": 321,
+      "created_at": "2026-12-01 08:56:24"
+    }
+  ]
+}

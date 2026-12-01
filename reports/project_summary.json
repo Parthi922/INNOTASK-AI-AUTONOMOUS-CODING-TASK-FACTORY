@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-01T08:56:55.928Z",
+  "projects": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "Innodata Autonomous Benchmark Suite",
+      "description": "Harbor 0.25.x benchmark task generation for Click, Zod, and JsonCpp.",
+      "status": "active",
+      "created_at": "2026-12-01 08:56:03"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 1,
+      "key": "click",
+      "name": "Click",
+      "github_url": "https://github.com/pallets/click",
+      "language": "Python",
+      "test_framework": "pytest",
+      "license": "BSD-3-Clause",
+      "default_tag": "8.1.8",
+      "local_path": "/app/applet/.cache/repos/click",
+      "clone_status": "ready",
+      "last_synced_at": "2026-12-01 08:56:23",
+      "created_at": "2026-12-01 08:56:03"
+    },
+    {
+      "id": 2,
+      "key": "zod",
+      "name": "Zod",
+      "github_url": "https://github.com/colinhacks/zod",
+      "language": "TypeScript",
+      "test_framework": "Vitest",
+      "license": "MIT",
+      "default_tag": "v3.24.2",
+      "local_path": "/app/applet/.cache/repos/zod",
+      "clone_status": "ready",
+      "last_synced_at": "2026-12-01 08:56:28",
+      "created_at": "2026-12-01 08:56:03"
+    },
+    {
+      "id": 3,
+      "key": "jsoncpp",
+      "name": "JsonCpp",
+      "github_url": "https://github.com/open-source-parsers/jsoncpp",
+      "language": "C++",
+      "test_framework": "CMake & ctest",
+      "license": "MIT",
+      "default_tag": "1.9.6",
+      "local_path": "/app/applet/.cache/repos/jsoncpp",
+      "clone_status": "ready",
+      "last_synced_at": "2026-12-01 08:56:55",
+      "created_at": "2026-12-01 08:56:03"
+    }
+  ],
+  "base_commits_count": 3,
+  "total_generated_tasks": 0,
+  "validated_tasks": 0,
+  "failed_tasks": 0,
+  "tasks_by_repository": {
+    "click": 0,
+    "zod": 0,
+    "jsoncpp": 0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "InnoTask AI",
+  "description": "Autonomous coding task factory that analyzes Click, Zod, and JsonCpp repositories, discovers diverse features, generates reference patches and tests, validates baseline vs oracle execution, and exports Harbor 0.25.x packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
